@@ -1,17 +1,7 @@
-# Virtual Environment
 loan_fraud_env_2/
-
-# Python Cache
 __pycache__/
-*.pyc
-
-# Build Files
 build/
 dist/
 *.egg-info/
-
-# Logs
 logs/
-
-# VS Code
-.vscode/
+.vscode/git init
